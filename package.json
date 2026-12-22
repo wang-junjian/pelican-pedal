@@ -2,6 +2,11 @@
   "name": "pelican-pedal",
   "description": "Pelican Pedal (鹈鹕兜风记) — a procedural 3D seaside cycling arcade game built with Three.js.",
   "license": "MIT",
+  "homepage": "https://wangjunjian.com/pelican-pedal/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/wang-junjian/pelican-pedal.git"
+  },
   "private": true,
   "version": "1.0.0",
   "type": "module",

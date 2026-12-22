@@ -1,6 +1,9 @@
 # 鹈鹕兜风记 · Pelican Pedal
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![GitHub Pages](https://img.shields.io/badge/Play-Online-159a9c)](https://wangjunjian.com/pelican-pedal/)
+
+### [▶ 点击在线试玩：https://wangjunjian.com/pelican-pedal](https://wangjunjian.com/pelican-pedal/)
 
 > 长喙一吞，烦恼全没！骑上薄荷绿小单车，在椰林海风里一路冲向灯塔。
 > A sunny 3D arcade cycling game starring a pelican in a captain's hat — built with Three.js, TypeScript and React.
@@ -67,7 +70,7 @@ npm run verify    # 使用 Playwright 检查渲染、方向映射、暂停与控
 
 `npm run verify` 会优先使用 Playwright 自带 Chromium，找不到时自动回退到系统 Chrome（支持 macOS / Linux），也可通过 `CHROMIUM_PATH=/path/to/chrome` 显式指定浏览器路径。
 
-`dist/` 是纯静态站点（Vite `base: './'`），可直接部署到 GitHub Pages、Nginx 或任意静态文件服务器。
+`dist/` 是纯静态站点（Vite `base: './'`），可直接部署到 GitHub Pages、Nginx 或任意静态文件服务器。仓库已内置 `.github/workflows/deploy-pages.yml`，推送到 `main` 分支即自动构建并发布到 GitHub Pages（线上地址：`https://wangjunjian.com/pelican-pedal/`）。
 
 ## 技术栈与实现要点
 
